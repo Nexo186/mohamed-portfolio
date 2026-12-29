@@ -3,7 +3,7 @@ SUBMISSION CHECKLIST
 [ ] Test the mobile menu and dark mode.
 [ ] Test project filters.
 [ ] Test contact form with invalid and valid entries.
-[ ] Upload the complete project (all folders) to a PUBLIC GitHub repository.
+[ ] Upload the complete project (all files) to a PUBLIC GitHub repository.
 [ ] Enable GitHub Pages from main / root.
 [ ] Submit both the live website URL and public repository URL.
 [ ] Make sure you understand the code and personalize the sample content.

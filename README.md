@@ -27,7 +27,7 @@ Open `index.html` in a browser. No build tools or backend are required.
 
 ## Publish with GitHub Pages
 1. Create a **public** GitHub repository (for example, `mohamed-portfolio`).
-2. Upload all files and folders in this project. Keep `index.html` at the repository root.
+2. Upload all files in this project. Keep `index.html` at the repository root.
 3. Open **Settings → Pages** in the repository.
 4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
 5. After publishing, your site will be available at `https://YOUR-USERNAME.github.io/mohamed-portfolio/`.
