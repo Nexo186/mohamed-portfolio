@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mohamed using the demo form on this portfolio website.">
+  <title>Contact | Mohamed Mostafa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header><div class="container nav-wrap">
+  <a class="logo" href="index.html">MM<span>.</span></a>
+  <nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="" >Home</a><a href="about.html" class="" >About</a><a href="skills.html" class="" >Skills</a><a href="projects.html" class="" >Projects</a><a href="contact.html" class="active" aria-current="page">Contact</a></nav>
+  <div class="nav-actions"><button class="icon-btn theme-btn" type="button" aria-label="Toggle dark mode">🌙</button><button class="menu-btn" type="button" aria-expanded="false" aria-label="Open navigation">☰</button></div>
+</div></header>
+<main><div class="container"><section class="page-head"><span class="eyebrow">Let's connect</span><h1>Contact</h1><p>Have a question, suggestion, or idea for a project? Send a message using the form below.</p></section>
+<section class="section"><div class="split"><article class="card"><h2>Send a message</h2><p style="color:var(--muted)">All fields are required. The form checks your details in the browser as a front-end demonstration.</p><form id="contact-form" novalidate>
+<div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name"><span class="error" data-error="name"></span></div>
+<div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com"><span class="error" data-error="email"></span></div>
+<div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message..."></textarea><span class="error" data-error="message"></span></div>
+<div class="success" role="status" aria-live="polite"></div><button class="btn" type="submit">Validate message ↗</button></form></article>
+<aside class="contact-info"><div class="info-row"><strong>Based in</strong><small>Alexandria, Egypt</small></div><div class="info-row"><strong>Interests</strong><small>Front-end development · Technology · Learning</small></div><div class="info-row"><strong>Availability</strong><small>Open to learning opportunities and student projects</small></div></aside></div></section></div></main>
+<footer><div class="container footer-wrap"><span>© 2026 Mohamed Mostafa. Built with HTML, CSS & JavaScript.</span><span>Learning by building.</span></div></footer>
+</body>
+</html>
